@@ -1,0 +1,252 @@
+
+    /* ====== GLOBAL STYLE ====== */
+    *{
+      margin: 0;
+      padding: 0px;
+     box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth; /* Smooth scrolling */
+      
+    }
+
+    body {
+      background: linear-gradient(135deg, #0f0f0f, #1c1c1c, #222);
+      color: #f5f5f5;
+      font-family: "Poppins", Arial, sans-serif;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    /* ====== HEADER ====== */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #1e1e1e;
+      padding: 15px 50px;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 10;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+      animation: fadeIn 1.2s ease-in-out;
+    }
+
+    header h2 {
+      font-size: 1.5rem;
+      letter-spacing: 1px;
+    }
+
+    nav {
+      background-color: rgba(0, 0, 0, 0.9);
+      border-radius: 30px;
+      padding: 8px 20px;
+    }
+
+    .menu {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+    }
+
+    .menu a {
+      text-decoration: none;
+      color: white;
+      font-weight: 500;
+      font-size: 0.95rem;
+      transition: color 0.3s;
+    }
+
+    .menu a:hover {
+      color: rgb(173, 216, 230);
+    }
+
+    /* ====== MAIN SECTION ====== */
+    section {
+      text-align: center;
+      padding: 120px 20px;
+      animation: fadeUp 1.5s ease-in-out;
+    }
+
+    #home {
+      margin-top: 100px;
+    }
+
+    .profile-pic {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid powderblue;
+      margin-bottom: 20px;
+      transition: transform 0.3s ease;
+    }
+
+    .profile-pic:hover {
+      transform: scale(1.20);
+      
+    }
+
+    .subtitle {
+      font-size: 1.1rem;
+      color: #ccc;
+      margin-bottom: 10px;
+      letter-spacing: 1px;
+    }
+
+    h1 {
+      font-size: 2.2rem;
+      margin-bottom: 20px;
+    }
+
+    .description {
+      max-width: 600px;
+      margin: 0 auto;
+      font-size: 0.95rem;
+      color: #ddd;
+    }
+
+    /* ====== BUTTON SECTIONS ====== */
+    .buttons {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 30px;
+      margin-top: 50px;
+      animation: fadeUp 1.8s ease-in-out;
+    }
+    
+
+    .btn {
+      width: 180px;
+      text-align: center;
+      padding: 12px 0;
+      border-radius: 40px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      border: 1px solid powderblue;
+    }
+
+    .btn:hover {
+      transform: scale(1.05);
+      background-color: rgba(173, 216, 230, 0.1);
+    }
+
+    .btn.hire {
+      background-color: #0066ff;
+      border: none;
+    }
+
+    .btn.hire:hover {
+      background-color: #3385ff;
+    }
+
+    /* ====== PROJECTS SECTION ====== */
+    #projects {
+      background-color: #181818;
+      text-align: center;
+      margin-top: 30px;
+      padding: 40px 20px;
+    }
+
+    .project-list {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 25px;
+      margin-top: 30px;
+    }
+
+    .project-card {
+      background-color: #1e1e1e;
+      padding: 20px;
+      border-radius: 15px;
+      width: 250px;
+      box-shadow: 0 3px 8px rgba(0, 0, 0, 0.4);
+      transition: transform 0.3s;
+    }
+
+    .project-card:hover {
+      transform: scale(1.09);
+    }
+
+    /* ====== CONTACT SECTION ====== */
+    #contact {
+      padding: 40px 20px;
+      text-align: center;
+      background-color: #101010;
+    }
+
+    .contact-info {
+      max-width: 500px;
+      margin: 0 auto;
+      font-size: 1.4rem;
+      color: #ccc;
+    }
+
+    .contact-info a {
+      color: powderblue;
+      text-decoration: none;
+    }
+
+    .contact-info a:hover {
+      text-decoration: underline;
+    }
+
+    /* ====== ANIMATIONS ====== */
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(-20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    
+
+    /* ====== RESPONSIVE ====== */
+    @media (max-width: 600px) {
+      header {
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      .buttons {
+        flex-direction: column;
+        gap: 15px;
+      }
+
+      .profile-pic {
+        width: 150px;
+        height: 150px;
+      }
+
+      .project-card {
+        width: 90%;
+      }
+    }
+    footer{
+      padding: 20px;
+      background-color: black;
+      text-align: center;
+      color: white;
+      margin-top: 50px;
+    }
+    

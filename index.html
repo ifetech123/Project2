@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css">
+  <title>Ifeoluwa Kelvin</title>
+
+  
+</head>
+
+<body>
+  <header>
+    <h2><b>Ifeoluwa Kelvin</b></h2>
+    <nav>
+      <ul class="menu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ===== HOME SECTION ===== -->
+  <section id="home">
+    <img src="profile.PNG" alt="Ifeoluwa Kelvin" class="profile-pic" />
+    <p class="subtitle">WEB DESIGNER & DEVELOPER</p>
+    <h1>Websites done right.</h1>
+    <p class="description">
+      <b>
+        I am a web developer from Nigeria, currently living in Lagos, 8 Layi Oke Street.
+        I enjoy building everything from small business sites to rich interactive web apps.
+        If you are a business seeking a web presence or an employer looking to hire, you can get in touch with me
+        <ins>here</ins>.
+      </b>
+    </p>
+
+    <div class="buttons">
+      <div ><button class="btn" onclick="alert('Kindy contact me! on the number below')">I need a Website ></button></div>
+      <div ><button class="btn hire" onclick="alert('Kindy contact me! on the number below')"> I'm looking to Hire ></button></div>
+    
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS SECTION ===== -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <p>Here are a few of my recent works.</p>
+    <div class="project-list">
+      <div class="project-card">
+        <h3>Portfolio Website</h3>
+        <p>A personal site showcasing my skills and projects.</p>
+      </div>
+      <div class="project-card">
+        <h3>Business Landing Page</h3>
+        <p>A responsive and modern homepage for a local brand.</p>
+      </div>
+      <div class="project-card">
+        <h3>Text to speech</h3>
+        <p>Also with the use of Javascript I was able to create (Text to speech) etc..</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT SECTION ===== -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <p class="contact-info">
+      Feel free to reach out for job opportunities or collaborations and i promise to put in all my best🦾😉😎.<br /><br />
+          Phone no: 09041999098 <br />
+      📧 Email: <a href="mailto:ifeoluwakelvin123@gmail.com">ifeoluwakelvin123@gmail.com</a><br />
+      💼 GitHub: <a href="https://github.com/ifetech123" target="_blank">github.com/ifetech123</a><br />
+      📍 Location: Lagos, Nigeria
+    </p>
+  </section>
+  <footer>
+    <div class="container foot">
+      <small>© <span id="year"></span> ifetech.<br> Becoming the best</small>
+    </div>
+  </footer>
+ 
+  <script>
+    document.getElementById('year').textContent= new Date().getFullYear();
+  </script>
+</body>
+</html>
